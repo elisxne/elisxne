@@ -22,7 +22,7 @@
 <table align="center" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="left" valign="middle">
-      <img src="https://file.garden/amd45evg90hz5PtR/Untitled405_20261129130603.png" width="210" height="auto" />
+      <img src="https://file.garden/amd45evg90hz5PtR/Untitled405_20261129130603.png" width="200" height="auto" />
     </td>
     <td align="center" valign="middle" style="padding: 0 10px;">
       <img src="https://file.garden/amd45evg90hz5PtR/Untitled407_20261129134537.png" width="300" height="auto" /><br>
