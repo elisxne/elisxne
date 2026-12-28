@@ -9,6 +9,7 @@
       𝗌𝗂𝗀𝗇 𝗆𝗒 <a href="https://vixxie.atabook.org/" target="_blank">新𝖻𝗈𝗈𝗄</a> , 𝗂𝗍'𝗌 𝖺𝗉𝗉𝗋𝖾𝖼𝗂𝖺𝗍𝖾𝖽!<br>
       𝖺𝗇𝗒 𝖿𝖺𝗇𝖽𝗈𝗆 𝗂𝗇𝗍  ♪  𝖻𝖺𝗌𝗂𝖼 𝖽𝗇𝗂<br>
         <br>
+        <a href="https://elisxne.carrd.co/" target="_blank">𝗋𝖾𝖺𝖽 𝗆𝗒 𝖼𝖺𝗋𝗋𝖽</a><br>
         <a href="https://elisxne.straw.page/" target="_blank">𝖼𝗈𝗆𝗆𝗂𝗌𝗌𝗂𝗈𝗇 𝗂𝗇𝖿𝗈</a>
         <br>
         <br>
