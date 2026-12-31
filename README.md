@@ -6,7 +6,7 @@
     <td align="center" valign="middle" style="padding: 0 10px;">
       <img src="https://file.garden/amd45evg90hz5PtR/Untitled418_20261231131655.png" width="300" height="auto" /><br>
       <br>
-      𝖾𝗅𝗂𝗌 ₒᵤ 𝗍𝗎𝗑  ✦  17 、𝗂𝗌𝖿𝗉<br>
+      𝖾𝗅𝗂𝗌  ₒᵤ  𝗍𝗎𝗑  ✦  17 、𝗂𝗌𝖿𝗉<br>
       𝗆𝗎𝗅𝗍𝗂𝖿𝖺𝗇𝖽𝗈𝗆  ♪  𝖻𝖺𝗌𝗂𝖼 𝖽𝗇𝗂<br>
         <br>
       <p align="center">
