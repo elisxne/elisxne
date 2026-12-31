@@ -10,7 +10,7 @@
       𝗆𝗎𝗅𝗍𝗂𝖿𝖺𝗇𝖽𝗈𝗆  ♪  𝖻𝖺𝗌𝗂𝖼 𝖽𝗇𝗂<br>
         <br>
       <p align="center">
-        <a href="https://vixxie.atabook.org/" style="text-decoration: none; outline: none;"><img src="https://file.garden/amd45evg90hz5PtR/Untitled414_20261230205512.png" width="71" alt="⸜(｡˃ ᵕ ˂ )⸝♡" style="border: none; outline: none;"></a><a href="https://elisxne.straw.page/" style="text-decoration: none; outline: none;"><img src="https://file.garden/amd45evg90hz5PtR/Untitled416_20261230210600.png" width="57" alt="⸜(｡˃ ᵕ ˂ )⸝♡" style="border: none; outline: none;"></a><a href="https://tuxxie.carrd.co/" style="text-decoration: none; outline: none;"><img src="https://file.garden/amd45evg90hz5PtR/Untitled415_20261230205952.png" width="64" alt="⸜(｡˃ ᵕ ˂ )⸝♡" style="border: none; outline: none;"></a><br>
+        <a href="https://vixxie.atabook.org/" style="text-decoration: none; outline: none;"><img src="https://file.garden/amd45evg90hz5PtR/Untitled414_20261230205512.png" width="71" alt="⸜(｡˃ ᵕ ˂ )⸝♡" style="border: none; outline: none;"></a><a href="https://elisxne.straw.page/" style="text-decoration: none; outline: none;"><img src="https://file.garden/amd45evg90hz5PtR/Untitled416_20261230210600.png" width="57" alt="⸜(｡˃ ᵕ ˂ )⸝♡" style="border: none; outline: none;"></a><a href="https://elisxne.carrd.co/" style="text-decoration: none; outline: none;"><img src="https://file.garden/amd45evg90hz5PtR/Untitled415_20261230205952.png" width="64" alt="⸜(｡˃ ᵕ ˂ )⸝♡" style="border: none; outline: none;"></a><br>
         <p align="center">
           <sup><sub>𝖼𝗅𝗂𝖼𝗄 𝗍𝗈 𝖺𝖼𝖼𝖾𝗌𝗌 𝗍𝗁𝖾 𝗅𝗂𝗇𝗄𝗌</sub></sup>
         </p>
