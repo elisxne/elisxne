@@ -25,7 +25,7 @@
         <br>
         
   <sub>[bunny](https://github.com/BunnyCoded)  [tea](https://github.com/PAlNTER)  [mio](https://github.com/forgottenfeelings)  [whisk](https://github.com/WhiskersDream)  [naiaa](https://github.com/AngelicDeceit)<sub><br>
-  <sub>[sylvie](https://github.com/kniferrific)  [sunny](https://github.com/sunnyfoggy)  [tes](https://github.com/piehiker)  [aven](https://github.com/avenueq)  [nyan](https://github.com/nyanmare)  [oresha](https://github.com/smokebomb)<sub><br>
+  <sub>[sylvie](https://github.com/kniferrific)  [sunny](https://github.com/sunnyfoggy)  [tes](https://github.com/voidIing)  [aven](https://github.com/avenueq)  [nyan](https://github.com/nyanmare)  [oresha](https://github.com/smokebomb)<sub><br>
     <br>
   +  𝗆𝗈𝗋𝖾 𝖿𝗋𝗂𝖾𝗇𝖽𝗌, 𝗅𝗈𝗏𝖾 𝗎 𝗀𝗎𝗒𝗌! :3c<br>
   𝖺𝗌𝗄 𝗂𝖿 𝗎 𝗐𝖺𝗇𝗍 𝗍𝗈 𝖻𝖾 𝖺𝖽𝖽𝖾𝖽
